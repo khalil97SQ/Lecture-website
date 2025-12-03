@@ -1,0 +1,330 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 20px;
+  background-image: url(background.png);
+  position: relative;
+  z-index: 1;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0 0 0 / 70%);
+  z-index: -1;
+}
+
+header h1 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+header p {
+  color: #d2d2d2;
+  margin-left: 15px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  color: white;
+  padding: 15px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  border-radius: 8px;
+  background-color: white;
+  color: black;
+}
+
+/* =================================================== */
+/* ==================== Home Page ==================== */
+/* =================================================== */
+.main-home {
+  width: 80%;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-home h2 {
+  padding: 12px;
+  border-radius: 8px;
+  margin: 0 auto 15px;
+  background-color: #4cb450;
+  color: white;
+  width: fit-content;
+  font-size: 22px;
+}
+
+.main-home img {
+  display: block;
+  border-radius: 50%;
+  margin: 10px auto 0;
+}
+
+.main-home p {
+  margin: 15px auto 0;
+  font-size: 14px;
+  color: #777;
+  width: 75%;
+  text-align: center;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* =================================================== */
+/* =================== About Page ==================== */
+/* =================================================== */
+.main-about {
+  width: 80%;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-about h1 {
+  font-size: 24px;
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.main-about h2 {
+  font-size: 22px;
+  color: #4caf50;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.main-about ul,
+.main-about ol {
+  margin-left: 30px;
+  padding-left: 15px;
+}
+
+.main-about li {
+  margin: 8px 0;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: rgba(76, 175, 80, 0.1);
+  border-radius: 8px;
+  padding: 8px;
+  transition: 0.3s;
+}
+
+.main-about li:hover {
+  background-color: rgba(76, 175, 80, 0.2);
+}
+
+.main-about table {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.main-about th,
+.main-about td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.main-about th {
+  background-color: #4caf50;
+  color: white;
+  text-transform: uppercase;
+}
+
+.main-about tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.main-about tbody tr:hover {
+  background-color: #e2f0e1;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+/* =================================================== */
+/* =================== Course Page =================== */
+/* =================================================== */
+.main-courses {
+  width: 80%;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-courses h1 {
+  font-size: 24px;
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.courses-table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.courses-table th,
+.courses-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.courses-table th {
+  background-color: #4caf50;
+  color: white;
+  text-transform: uppercase;
+}
+
+.courses-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.courses-table tbody tr:hover {
+  background-color: #e2f0e1;
+}
+
+.course-descriptions {
+  margin-top: 30px;
+}
+
+.course-descriptions h2 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.course-description {
+  margin-bottom: 20px;
+}
+
+.course-description h3 {
+  font-size: 20px;
+  color: #4caf50;
+}
+
+.course-description p {
+  font-size: 16px;
+  color: #555;
+  margin-top: 4px;
+  margin-left: 10px;
+}
+
+/* =================================================== */
+/* ================== Contact Page =================== */
+/* =================================================== */
+.main-contact {
+  width: 80%;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-contact h1 {
+  font-size: 24px;
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form label {
+  font-size: 16px;
+  color: #333;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  padding: 12px;
+  font-size: 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #45a049;
+}
+
+.contact-info {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.contact-info h2 {
+  font-size: 22px;
+  color: #4caf50;
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  font-size: 16px;
+  color: #555;
+}

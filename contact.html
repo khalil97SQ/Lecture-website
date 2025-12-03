@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Dr. Moamer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="info">
+        <h1>Contact Dr. Moamer</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main-contact">
+      <h1>Contact the Lecturer</h1>
+
+      <form class="contact-form">
+        <label for="name">Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your name"
+          required
+        />
+
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        />
+
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject" required>
+          <option value="inquiry">Inquiry</option>
+          <option value="feedback">Feedback</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          placeholder="Enter your message"
+          required
+        ></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <section class="contact-info">
+        <h2>Contact Information</h2>
+        <p><strong>Email:</strong> moamer123q@alazhar.org</p>
+        <p>
+          <strong>Office Location:</strong> First Floor, Al-Jalil Building, next
+          to the Dean's Office, Al-Azhar University
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Dr. Moamer All rights reserved.</p>
+    </footer>
+  </body>
+</html>
